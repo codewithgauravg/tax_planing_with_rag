@@ -1,0 +1,30 @@
+[project]
+name = "tax-rag-planner"
+version = "1.0.0"
+description = "AI Tax Planning Assistant with RAG"
+authors = [{name = "Your Name"}]
+dependencies = [
+    "streamlit>=1.32",
+    "langchain>=0.1.0",
+    "langchain-community>=0.0.10",
+    "faiss-cpu>=1.7.4",
+    "sentence-transformers>=2.2.2",
+    "pypdf>=3.17.0",
+    "pandas>=2.0.0",
+    "plotly>=5.18.0",
+    "requests>=2.31.0",
+    "ollama>=0.1.0",
+    "python-dotenv>=1.0.0",
+    "unstructured>=0.10.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+dev-dependencies = ["pytest", "black", "isort"]
+
+[tool.black]
+line-length = 88
+target-version = ['py310']

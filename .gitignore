@@ -1,16 +1,4 @@
-# Virtual environment
-.venv/
-
-# Python cache
+venv/
 __pycache__/
+.env
 *.pyc
-
-# OS files
-.DS_Store
-Thumbs.db
-
-# Streamlit cache
-.streamlit/
-
-# Logs
-*.log
